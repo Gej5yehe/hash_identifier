@@ -26,7 +26,7 @@
 ### ⚡ Live Demo
 
 ```text
-root@kali:~# hashid 5f4dcc3b5aa765d61d8327deb882cf99
+$ python -m hash_identifier 5f4dcc3b5aa765d61d8327deb882cf99
 
                         Possible Hash Matches
 ┌─────┬─────────────────────────────┬──────────────┬────────────┐
@@ -42,7 +42,7 @@ root@kali:~# hashid 5f4dcc3b5aa765d61d8327deb882cf99
 ```
 
 ```text
-root@kali:~# hashid '$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjIQ68YbaS'
+$ python -m hash_identifier '$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjIQ68YbaS'
 
                         Possible Hash Matches
 ┌─────┬───────────────┬──────────────┬────────────┐
@@ -54,7 +54,7 @@ root@kali:~# hashid '$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjIQ68Yba
 ```
 
 ```text
-root@kali:~# hashid --split 'admin@corp.com:5f4dcc3b5aa765d61d8327deb882cf99:s4lt'
+$ python -m hash_identifier --split 'admin@corp.com:5f4dcc3b5aa765d61d8327deb882cf99:s4lt'
 
                     Field Analysis (split on ':')
 ┌─────────┬──────────────────────────┬───────────┬─────────────────┐
@@ -101,19 +101,96 @@ Includes a scikit-learn classifier trained on character n-grams achieving **99.9
 
 ---
 
-### 🚀 Quick Start
+### 🚀 Installation (Step-by-Step)
+
+This project uses two tools: **uv** (a fast Python package manager) and **just** (a command runner). Follow these steps from scratch.
+
+#### Step 1: Install Python
+
+Make sure you have **Python 3.12+** installed. You can download it from [python.org](https://www.python.org/downloads/). During installation on Windows, **check the box that says "Add Python to PATH"**.
+
+Verify it works:
+```bash
+python --version
+```
+
+#### Step 2: Install `uv` (Python Package Manager)
+
+`uv` replaces `pip` and `venv`. It is 10-100x faster.
+
+**Windows (PowerShell):**
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+**macOS / Linux:**
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+After installing, **close and reopen your terminal**, then verify:
+```bash
+uv --version
+```
+
+#### Step 3: Install `just` (Command Runner) — Optional
+
+`just` lets you run shortcuts like `just run` and `just test`. It is optional — you can run everything with `uv` directly.
+
+**Windows (PowerShell):**
+```powershell
+winget install Casey.Just
+```
+
+**macOS:**
+```bash
+brew install just
+```
+
+**Linux:**
+```bash
+cargo install just
+# or on Ubuntu/Debian:
+snap install --edge just
+```
+
+Verify:
+```bash
+just --version
+```
+
+#### Step 4: Clone and Set Up the Project
 
 ```bash
 # Clone the repository
 git clone https://github.com/Gej5yehe/hash_identifier.git
 cd hash_identifier
 
-# Install dependencies
+# Install all dependencies (creates .venv automatically)
 uv sync
-
-# Run the tool
-uv run python -m hash_identifier
 ```
+
+That's it! Everything is installed.
+
+#### Step 5: Run the Tool
+
+```bash
+# Option A: Using uv (recommended)
+uv run python -m hash_identifier
+
+# Option B: Using just (if you installed it)
+just run
+
+# Option C: Using the venv directly (Windows)
+.venv\Scripts\python.exe -m hash_identifier
+
+# Option C: Using the venv directly (macOS/Linux)
+.venv/bin/python -m hash_identifier
+```
+
+You should see the interactive banner. Paste any hash and press Enter!
+
+---
 
 ### 📖 Usage
 
