@@ -1,0 +1,6 @@
+- id: block-hashes
+  name: Block Accidental Hash Commits
+  description: Prevent committing HIGH confidence password hashes.
+  entry: python pre_commit_hook.py
+  language: system
+  types: [text]
