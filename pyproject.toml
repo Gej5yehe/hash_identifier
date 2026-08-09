@@ -1,7 +1,7 @@
 [project]
 name = "hash-identifier"
 version = "0.1.0"
-description = "Add your description here"
+description = "A high-performance, structurally-aware hash identification tool with hashcat integration."
 readme = "README.md"
 authors = [
     { name = "Gej5yehe", email = "59026793+Gej5yehe@users.noreply.github.com" }
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-hash-identifier = "hash_identifier:main"
+hash-identifier = "hash_identifier:run"
 
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]
