@@ -12,7 +12,14 @@ Supports:
 import argparse
 import json
 import sys
+import os
 from dataclasses import asdict
+
+# Fix Windows terminal encoding — force UTF-8 so Rich can print Unicode
+if sys.platform == "win32":
+    os.environ.setdefault("PYTHONIOENCODING", "utf-8")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from rich.console import Console
 from rich.table import Table
