@@ -1,13 +1,15 @@
 """
 core.py — The identification engine for the Hash Identifier tool.
 
+Author: Gej5yehe (https://github.com/Gej5yehe)
+License: MIT
+
 This module contains:
   1. HashSignature   — a dataclass describing a single hash format
   2. HASH_TABLE      — the master list of every known hash signature
-  3. HASHCAT_MODES   — a lookup dict mapping algorithm name → hashcat -m number
-  4. identify_hash() — the main identification function
-  5. detect_non_hash() — catches URLs, JWTs, Base58, Base32, 0x-prefixed strings
-  6. split_and_identify() — splits colon-separated records and identifies each field
+  3. identify_hash() — the main identification function
+  4. detect_non_hash() — catches URLs, JWTs, Base58, Base32, 0x-prefixed strings
+  5. split_and_identify() — splits colon-separated records and identifies each field
 """
 
 import re

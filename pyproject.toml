@@ -7,6 +7,7 @@ authors = [
     { name = "Gej5yehe", email = "59026793+Gej5yehe@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
+license = "MIT"
 dependencies = [
     "rich>=15.0.0",
     "scikit-learn>=1.9.0",

@@ -20,8 +20,8 @@ This tool uses `uv` for lightning-fast dependency management and `just` as a com
 
 ```bash
 # Clone the repository
-git clone https://github.com/CarterPerez-dev/hash-identifier.git
-cd hash-identifier
+git clone https://github.com/Gej5yehe/hash_identifier.git
+cd hash_identifier
 
 # Install dependencies and setup environment
 uv sync
@@ -91,3 +91,9 @@ just test
 # or
 uv run pytest -v
 ```
+
+## Author
+Built by [Gej5yehe](https://github.com/Gej5yehe).
+
+## License
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.

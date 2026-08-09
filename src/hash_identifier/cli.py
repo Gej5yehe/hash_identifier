@@ -1,6 +1,9 @@
 """
 cli.py — The command-line interface for the Hash Identifier tool.
 
+Author: Gej5yehe (https://github.com/Gej5yehe)
+License: MIT
+
 Supports:
   - Interactive mode (default, with banner and loop)
   - Single hash from command-line argument

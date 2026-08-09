@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
-ml_experiment.py - Challenge 5.2
+ml_experiment.py — ML classifier experiment for hash identification.
+
+Author: Gej5yehe (https://github.com/Gej5yehe)
+License: MIT
 
 Trains a LogisticRegression model on character n-grams to identify hashes.
-We will train it on 3 classes:
-1. MD5 (32 hex)
-2. SHA-256 (64 hex)
-3. bcrypt (60 chars, base64-like with $2b$ prefix)
+Trained on 3 classes:
+  1. MD5 (32 hex)
+  2. SHA-256 (64 hex)
+  3. bcrypt (60 chars, base64-like with $2b$ prefix)
 
-This experiment proves that ML can learn structural boundaries (like length and
-character distributions) without us explicitly programming those rules into the code!
+Proves that ML can learn structural boundaries (like length and
+character distributions) without explicitly programming those rules.
 """
 
 import hashlib

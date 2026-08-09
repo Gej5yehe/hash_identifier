@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
-pre_commit_hook.py - Prevent accidentally committing password hashes.
+pre_commit_hook.py — Prevent accidentally committing password hashes.
+
+Author: Gej5yehe (https://github.com/Gej5yehe)
+License: MIT
 
 Reads files provided as arguments, scans line-by-line for things that look
 like HIGH confidence password hashes, and blocks the commit if found.
